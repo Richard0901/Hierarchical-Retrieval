@@ -1,0 +1,5 @@
+{
+  "name": "分层检索策略生成器",
+  "description": "基于 Scopus 高级检索语法的智能分层检索策略生成工具，帮助研究人员构建结构化的文献检索方案。",
+  "requestFramePermissions": []
+}
